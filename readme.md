@@ -1,0 +1,1 @@
+install requirement and run python merge_pdfs.py, it will merge all files inside "files" folder in alphabetical order
